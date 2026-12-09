@@ -1,0 +1,21 @@
+Question,Expected,Actual,Status
+What is the capital of India?,New Delhi,chennai,REVIEW
+What is the capital of France?,Paris,london,REVIEW
+What is the capital of Japan?,Tokyo,nagasaki,REVIEW
+Which country is London located in?,United Kingdom,ukraine,REVIEW
+What is the largest ocean on Earth?,Pacific Ocean,pacific ocean,PASS
+What is 5 plus 5?,10,ten,REVIEW
+What is 12 multiplied by 5?,60,0,REVIEW
+What is 100 divided by 4?,25,4,REVIEW
+What is the square root of 144?,12,144,REVIEW
+What is 50 minus 20?,30,0,REVIEW
+Which planet is known as the Red Planet?,Mars,uranus,REVIEW
+What is the chemical formula for water?,H2O,k,REVIEW
+How many legs does a spider have?,8,four,REVIEW
+Which organ pumps blood in the human body?,Heart,pulmonary,REVIEW
+What is the closest star to Earth?,Sun,neptune,REVIEW
+How many days are in a week?,7,7,PASS
+How many months are in a year?,12,365,REVIEW
+Who wrote Hamlet?,William Shakespeare,edward henry iv,REVIEW
+How many hours are in a day?,24,365,REVIEW
+How many days are in a leap year?,366,365,REVIEW
